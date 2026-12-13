@@ -10,6 +10,9 @@
 }
   "type": "module",
   "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js"
+  },
   "dependencies": {
     "baileys": "^6.7.16",
     "express": "^4.19.2",
