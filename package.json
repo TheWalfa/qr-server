@@ -1,13 +1,6 @@
 {
   "name": "qr-server",
   "version": "1.0.0",
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-  
-  }
-}
   "type": "module",
   "engines": { "node": ">=20" },
   "scripts": {
@@ -19,4 +12,4 @@
     "pino": "^9.5.0",
     "qrcode": "^1.5.4"
   }
-
+}
