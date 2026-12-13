@@ -5,7 +5,7 @@
     "start": "node server.js"
   },
   "dependencies": {
-    ...
+  
   }
 }
   "type": "module",
